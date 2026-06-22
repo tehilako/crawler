@@ -1,0 +1,60 @@
+# Build outputs
+bin/
+obj/
+out/
+publish/
+
+# .NET user and tooling files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+TestResults/
+*.trx
+coverage/
+coverage.*
+*.coverage
+*.coveragexml
+
+# Entity Framework local artifacts
+efbundle*
+
+# Node / Vite
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDE / editor
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Docker/local data
+docker-data/
+postgres_data/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
