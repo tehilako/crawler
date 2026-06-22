@@ -94,18 +94,7 @@ public sealed class JobService : IJobReadService, IJobWriteService
         _db.Jobs.Add(job);
         await _db.SaveChangesAsync(cancellationToken);
 
-        try
-        {
-            _publisher.Publish(new CrawlJobMessage(job.Id, job.InputUrl, job.MaxDepth));
-        }
-        catch (Exception ex)
-        {
-            job.Status = JobStatus.Failed;
-            job.FailureReason = "Failed to enqueue crawl job.";
-            job.CompletedAt = DateTime.UtcNow;
-            await _db.SaveChangesAsync(cancellationToken);
-            throw new InvalidOperationException("Failed to enqueue crawl job.", ex);
-        }
+        _publisher.Publish(new CrawlJobMessage(job.Id, job.InputUrl, job.MaxDepth));
 
         return ToDto(job);
     }

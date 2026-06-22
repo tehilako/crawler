@@ -18,6 +18,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\Crawl.Api\Crawl.Api.csproj" />
     <ProjectReference Include="..\Crawl.Domain\Crawl.Domain.csproj" />
     <ProjectReference Include="..\Crawl.Infrastructure\Crawl.Infrastructure.csproj" />
     <ProjectReference Include="..\Crawl.Worker\Crawl.Worker.csproj" />

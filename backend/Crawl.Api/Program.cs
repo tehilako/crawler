@@ -1,7 +1,7 @@
+using Crawl.Api.Services;
 using Crawl.Infrastructure;
 using Crawl.Infrastructure.Health;
 using Crawl.Infrastructure.Persistence;
-using Crawl.Infrastructure.Services;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);

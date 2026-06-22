@@ -1,4 +1,4 @@
-namespace Crawl.Infrastructure.Services;
+namespace Crawl.Api.Dtos;
 
 public sealed record JobDto(
     Guid Id,

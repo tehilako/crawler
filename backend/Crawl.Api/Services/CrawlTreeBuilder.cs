@@ -1,6 +1,7 @@
+using Crawl.Api.Dtos;
 using Crawl.Domain.Entities;
 
-namespace Crawl.Infrastructure.Services;
+namespace Crawl.Api.Services;
 
 public static class CrawlTreeBuilder
 {

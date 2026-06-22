@@ -1,7 +1,7 @@
+using Crawl.Api.Services;
 using Crawl.Domain.Entities;
-using Crawl.Infrastructure.Services;
 
-namespace Crawl.Tests.Infrastructure.Services;
+namespace Crawl.Tests.Api.Services;
 
 public class CrawlTreeBuilderTests
 {
